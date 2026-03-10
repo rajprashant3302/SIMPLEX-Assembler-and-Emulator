@@ -1,0 +1,4 @@
+00000000 fffffffe val: SET 75 
+00000001 fffffe00 ldc val 
+00000002 00000001 adc val2 
+00000003 fffffffe val2: SET 66 

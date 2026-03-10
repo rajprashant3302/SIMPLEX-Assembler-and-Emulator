@@ -1,0 +1,8 @@
+Error: Duplicate label 'label' at line 4
+Error: Undefined label 'nonesuch' at line 5
+Error: Undefined label '08ge' at line 6
+Error: Missing operand at line 7
+Error: Unexpected operand at line 8
+Error: Undefined label '5,' at line 9
+Error: Invalid instruction 'fibble' at line 11
+Error: Invalid instruction '0def' at line 12
